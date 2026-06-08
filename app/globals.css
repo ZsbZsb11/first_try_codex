@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #0f141b;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #0f141b;
+  color: #e8edf2;
+}
+
+a {
+  text-underline-offset: 4px;
+}
